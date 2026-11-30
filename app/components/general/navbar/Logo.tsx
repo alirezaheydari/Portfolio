@@ -4,10 +4,15 @@ import { LuCodeXml } from "react-icons/lu";
 
 const Logo: React.FC = () => {
   return (
-    <Link href="/">
-          <div className="w-10 h-10 bg-gray-200 ">
-              <LuCodeXml />
-          </div>
+      <Link href="/" className="flex items-center space-x-2">
+        <>
+            <div className="w-10 h-10 bg-gray-200 rounded-full grid place-items-center">
+                <LuCodeXml />
+            </div>
+            <p className="text-gray-200 font-bold md:text-2xl hidden sm:block">
+                Webdev
+            </p>
+        </>
     </Link>
   )
 };

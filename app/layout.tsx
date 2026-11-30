@@ -18,10 +18,15 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
-      className={`${poppins.className} h-full antialiased`} >
-      <body className={`${poppins.className} antialiased bg-slate-950 min-h-full flex flex-col `}>
-        <Navbar />
-        {children}
+      className={`${poppins.className} h-full antialiased`}
+      suppressHydrationWarning
+    >
+      <body className={`${poppins.className} antialiased bg-slate-950 min-h-full flex flex-col `}
+        suppressHydrationWarning >
+        <>
+          <Navbar />
+          {children}
+        </>
       </body>
     </html>
   );

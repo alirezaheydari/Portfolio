@@ -1,10 +1,36 @@
+
 import React from "react"
+import Logo from "./Logo";
+import Link from "next/link";
+
+
+const navLinks = [
+    {url: '#home', label:"Home"},
+    {url: '#services', label:"Services"},
+    {url: '#resume', label:"Resume"},
+    {url: '#projects', label:"Projects"},
+    {url: '#testimonials', label:"Testimonials"},
+    {url: '#contact', label:"Contact"}
+]
+
+
 
 const Navbar: React.FC = () => {
   return (
     <nav className="fixed z-50 w-full h-18">
         <div className="flex items-center h-full justify-between w-[90%] mx-auto">
               <Logo />  
+
+
+              <ul className="hidden lg:flex space-x-10">
+                  {navLinks.map((link, index) => (
+                          <li key={link.url} >
+                              <Link className="text-gray-200 hover:text-cyan-300 font-medium transition-colors duration-300" href={link.url}>
+                                  {link.label}
+                              </Link>
+                          </li>))
+                  }
+              </ul>
         </div>
     </nav>
   )
