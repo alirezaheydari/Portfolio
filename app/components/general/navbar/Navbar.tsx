@@ -2,6 +2,8 @@
 import React from "react"
 import Logo from "./Logo";
 import Link from "next/link";
+import LinkButton from "../LinkButton";
+import { LuDownload } from "react-icons/lu";
 
 
 const navLinks = [
@@ -31,6 +33,17 @@ const Navbar: React.FC = () => {
                           </li>))
                   }
               </ul>
+
+              {/* button */}
+              <LinkButton
+                  href="/document/resume.pdf"
+                  text="Download CV"
+                  download
+                  iconPosition="left"
+                  icon={LuDownload}
+              />
+
+
         </div>
     </nav>
   )
