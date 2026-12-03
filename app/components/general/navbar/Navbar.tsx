@@ -1,10 +1,10 @@
 "use client"
 
-import React from "react"
+import React, { useEffect } from "react"
 import Logo from "./Logo";
 import Link from "next/link";
 import LinkButton from "../LinkButton";
-import { LuDownload } from "react-icons/lu";
+import { LuDownload, LuMenu, LuX } from "react-icons/lu";
 import MobileNav from "./MobileNav";
 
 
@@ -21,8 +21,25 @@ export const navLinks = [
 
 const Navbar: React.FC = () => {
     const [navOpen, setNavOpen] = React.useState(false);
+    const [navBackground, setNavBackground] = React.useState(false);
+
+    useEffect(() => {
+        const navHandler = () => {
+            if (window.scrollY > 90) {
+                setNavBackground(true);
+            } else {
+                setNavBackground(false);
+            }
+        };
+
+        window.addEventListener('scroll', navHandler);
+        return () => {
+            window.removeEventListener('scroll', navHandler);
+        };
+    }, []);
+
   return (
-    <nav className="fixed z-50 w-full h-18">
+      <nav className={`fixed z-50 w-full h-18 transition-all duration-300${ navBackground ? ' bg-slate-900 shadow-md' : '' } `}>
         <div className="flex items-center h-full justify-between w-[90%] mx-auto">
               <Logo />  
 
@@ -48,7 +65,9 @@ const Navbar: React.FC = () => {
                         icon={LuDownload}
                         />
                 </div>
-
+                <button className="w-8 h-8 cursor-pointer text-white z-100 lg:hidden" onClick={() => setNavOpen(!navOpen)}>
+                { navOpen ? <LuX size={30} /> : <LuMenu size={30} /> }
+                </button>
               <MobileNav navOpen={navOpen} onClose={() => setNavOpen(false)} />
         </div>
     </nav>

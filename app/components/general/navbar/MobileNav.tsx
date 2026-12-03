@@ -8,12 +8,15 @@ interface MobileNavProps {
 
 
 export default function MobileNav({ navOpen, onClose }: MobileNavProps) {
+
+  const showMobileNav = navOpen ? 'translate-x-0' : 'translate-x-full';
+
   return (
     <>
         {/* insetbackground */}
-        <div className={`fixed inset-0 transform right-0 z-50 bg-black bg-opacity-30 transition-all w-full h-screen duration-500 ${navOpen ? 'opacity-100' : 'opacity-0 pointer-events-none'}`} onClick={onClose}></div>
+        <div className={`fixed inset-0 transform right-0 z-50 bg-black bg-opacity-30 transition-all w-full h-screen duration-500 ${showMobileNav}`} onClick={onClose}></div>
           {/* navlinks */}
-          <ul className={'fixed flex items-cneter justify-center text-white flex-col h-full transform transition-all duration-500 delay-300 w-[80%] sm:w-[60%] bg-slate-800 space-y-1 z-80 right-0 top-0'} >
+          <ul className={`fixed flex items-cneter justify-center text-white flex-col h-full transform transition-all duration-500 delay-300 w-[80%] sm:w-[60%] bg-slate-800 space-y-1 z-80 right-0 top-0 ${showMobileNav}`} >
               {navLinks.map((link: { url: string; label: string }) => {
                   return (
                       <li key={link.url}>
