@@ -1,12 +1,14 @@
+"use client"
 
 import React from "react"
 import Logo from "./Logo";
 import Link from "next/link";
 import LinkButton from "../LinkButton";
 import { LuDownload } from "react-icons/lu";
+import MobileNav from "./MobileNav";
 
 
-const navLinks = [
+export const navLinks = [
     {url: '#home', label:"Home"},
     {url: '#services', label:"Services"},
     {url: '#resume', label:"Resume"},
@@ -18,6 +20,7 @@ const navLinks = [
 
 
 const Navbar: React.FC = () => {
+    const [navOpen, setNavOpen] = React.useState(false);
   return (
     <nav className="fixed z-50 w-full h-18">
         <div className="flex items-center h-full justify-between w-[90%] mx-auto">
@@ -34,16 +37,19 @@ const Navbar: React.FC = () => {
                   }
               </ul>
 
-              {/* button */}
-              <LinkButton
-                  href="/document/resume.pdf"
-                  text="Download CV"
-                  download
-                  iconPosition="left"
-                  icon={LuDownload}
-              />
 
+              
+                <div className="hidden lg:block " >
+                    <LinkButton
+                        href="/document/resume.pdf"
+                        text="Download CV"
+                        download
+                        iconPosition="left"
+                        icon={LuDownload}
+                        />
+                </div>
 
+              <MobileNav navOpen={navOpen} onClose={() => setNavOpen(false)} />
         </div>
     </nav>
   )
