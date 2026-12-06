@@ -67,7 +67,8 @@ const Navbar: React.FC = () => {
                 </div>
                 <button className="w-8 h-8 cursor-pointer text-white z-100 lg:hidden" onClick={() => setNavOpen(!navOpen)}>
                 { navOpen ? <LuX size={30} /> : <LuMenu size={30} /> }
-                </button>
+              </button>
+              
               <MobileNav navOpen={navOpen} onClose={() => setNavOpen(false)} />
         </div>
     </nav>
