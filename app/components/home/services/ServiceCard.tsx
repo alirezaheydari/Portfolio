@@ -1,9 +1,18 @@
-import React from 'react'
+import Image from 'next/image'
 
-export default function ServiceCard() {
+interface ServiceCardProps {
+  icon: string,
+  name: string,
+  description: string,
+
+}
+
+export default function ServiceCard({ icon, name, description }: ServiceCardProps) {
   return (
     <div>
-      
+      <Image src={icon} alt="service-icon" width={60} height={60}/>
+      <h3 className="my-4 text-sl md:text-2xl font-bold text-gray-200 ">{name}</h3>
+      <p className="text-gray-300 text-sm md:text-base">{description}</p>
     </div>
   )
 }
