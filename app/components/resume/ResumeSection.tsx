@@ -1,5 +1,6 @@
-import React from 'react'
+import { LuGraduationCap } from 'react-icons/lu'
 import Header from '../general/Header'
+import ResumeCard from './ResumeCard'
 
 export default function ResumeSection() {
   return (
@@ -10,11 +11,19 @@ export default function ResumeSection() {
               <div>
                 <Header title="Education" as="h2" />
                   <div className='space-y-6'>
-                      
+                      <ResumeCard role="Bachelor of Software Engineering" icon={LuGraduationCap} date="University of Example, 2016 - 2020" description="Graduated with honors, focusing on software development and algorithms." />
                 </div>    
               </div>
               
-              {/* work experience */}
+        {/* work experience */}
+        <div>
+                <Header title="Work Experience" as="h2" />
+                  <div className='space-y-6'>
+                      <ResumeCard role="Backend Developer" icon={LuGraduationCap} date="2018 - 2020" description="Aryan System ERP " />
+                      <ResumeCard role="Fullstack Developer" icon={LuGraduationCap} date="2020 - 2025" description="Aryan System ERP " />
+                      <ResumeCard role="Backend Developer" icon={LuGraduationCap} date="2025" description="Aryan System ERP " />
+                </div>    
+              </div>
           </div>
       
     </section>
