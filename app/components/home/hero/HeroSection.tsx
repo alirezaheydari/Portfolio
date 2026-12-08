@@ -8,11 +8,8 @@ import Particles from './Particles'
 
 export default function HeroSection() {
   return (
-      <section id='home' className='h-screen relative flex justify-cneter items-center overflow-hidden flex-col'>
-          
-          import Particles from './Particles';
-
-<div style={{ width: '100%', height: '600px', position: 'relative' }}>
+      <section id='home' className='relative flex min-h-svh flex-col items-center justify-center overflow-hidden px-4 py-24'>
+<div className='absolute inset-0' aria-hidden='true'>
   <Particles
     particleColors={["#ffffff","#ffffff","#ffffff"]}
     particleCount={200}
@@ -44,9 +41,9 @@ export default function HeroSection() {
 </div>
 
 
-          <div className='absolute z-10 contents flex-col items-center'>
+          <div className='relative z-10 flex w-full max-w-6xl flex-col items-center'>
               {/* growing image */}
-                <div className="w-37.5 h-37.5 relative m-auto">
+                <div className="relative h-37.5 w-37.5 shrink-0">
                 {/* Glowing background */}
                 <div className="absolute inset-0 rounded-full
                     bg-linear-to-r from-blue-500 to-purple-600
@@ -54,17 +51,18 @@ export default function HeroSection() {
                 </div>
 
             {/* Profile image */}
-            <div className="inset-0 z-10 rounded-full overflow-hidden">
+            <div className="absolute inset-0 z-10 rounded-full overflow-hidden">
                 <Image
                     src="/Images/profile.jpg"
                     alt="Profile"
                     className="rounded-full object-cover"
                     fill
+                    sizes="150px"
                 />
             </div>
             
             </div>
-            <div className='absolute top-135.25 '>
+            <div className='w-full text-center'>
                 
             <h1 className='text-center text-3xl sm:text-4xl md:text-5xl lg:text-6xl my-6 font-bold tracking-wide text-transparent bg-clip-text bg-linear-to-r from-indigo-500 to-gray-300'>
                 Hi, I&apos;m a .Net Developer
