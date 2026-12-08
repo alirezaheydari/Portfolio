@@ -62,7 +62,6 @@ export default function TestimonialsSection() {
                               <div className="flex items-center gap-3">
                                   <div className="relative w-10 h-10 rounded-full">
                                       <Image src={testimonial.image} alt={"testimonial-pic"} className="object-cover rounded-full" fill/>
-                                      
                                   </div>
 
                                   <div className="py-4">
