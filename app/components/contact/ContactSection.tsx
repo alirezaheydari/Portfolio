@@ -24,7 +24,7 @@ const contactInfo = [
 export default function ContactSection() {
   return (
         <section id='contact' className="py-16 lg:py-30">
-            <div className="w-[90%] md:w-[80%] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-12">
+            <div className="w-[90%] md:w-[80%] lg:w-[70%] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-12">
                     <div >
                             <h2 className="py-3 text-3xl md:text-4xl font-bold tracking-wide text-transparent bg-clip-text bg-linear-to-r from-indigo-500 to-gray-300">Ready to Collaboration?</h2>
                             <p className="text-gray-400 mb-10 text-base lg:text-lg leading-relaxed">
@@ -39,11 +39,27 @@ export default function ContactSection() {
                                   <div className="h-15 w-15 rounded-full bg-white/5 text-white transition-transform group-hover:scale-105 grid place-items-center">
                                       {item.icon}
                                   </div>
+                                  <div>
+                                      <h4 className="text-md font-medium text-white ">
+                                          {item.title}
+                                      </h4>
+                                      <p className="text-md text-gray-400">
+                                          {item.value}
+                                      </p>
+                                  </div>
                               </Link>
                           )
                       })}
                   </div>
-                    </div>
+              </div>
+              
+              {/* form */}
+              <div>
+                  <form className="rounded-lg bg-slate-900 px-4 py-8" action="">
+                      <input type="text" placeholder="Your Name" className="px-4 py-3.5 my-4 bg-slate-800 outline-none rounded-md w-full text-gray-200 placeholder-gray-400 " required />
+                      
+                  </form>
+              </div>
             </div>
       
         </section>
