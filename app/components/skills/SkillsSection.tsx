@@ -6,17 +6,19 @@ import { RiNextjsFill } from "react-icons/ri";
 import { FaDocker, FaReact } from "react-icons/fa";
 import { VscAzureDevops } from "react-icons/vsc";
 import { TbBrandCSharp } from "react-icons/tb";
+import { AiOutlineConsoleSql } from "react-icons/ai";
 
 
 const skills = [
-    { name: "JavaScript", icon: <DiJavascript />, skillLevel: 85 },
-    { name: "TypeScript", icon: <BsTypescript />, skillLevel: 80 },
-    { name: "DOt Net", icon: <SiDotnet  />, skillLevel: 75 },
-    { name: "C Sharp", icon: <TbBrandCSharp   />, skillLevel: 70 },
-    { name: "Next.js", icon: <RiNextjsFill />, skillLevel: 90 },
-    { name: "Node.js", icon: <FaReact />, skillLevel: 85 },
-    { name: "FaDocker ", icon: <FaDocker  />, skillLevel: 80 },
-    { name: "AzureDevops  ", icon: <VscAzureDevops   />, skillLevel: 75 }
+    { name: "JavaScript", icon: <DiJavascript />, skillLevel: 70 },
+    { name: "TypeScript", icon: <BsTypescript />, skillLevel: 70 },
+    { name: "DOt Net", icon: <SiDotnet  />, skillLevel: 90 },
+    { name: "C Sharp", icon: <TbBrandCSharp   />, skillLevel: 90 },
+    { name: "Entity Framework", icon: <AiOutlineConsoleSql />, skillLevel: 85 },
+    { name: "Next.js", icon: <RiNextjsFill />, skillLevel: 70 },
+    { name: "Node.js", icon: <FaReact />, skillLevel: 70 },
+    { name: "FaDocker ", icon: <FaDocker  />, skillLevel: 70 },
+    { name: "AzureDevops  ", icon: <VscAzureDevops   />, skillLevel: 85 }
 
 ]
 
@@ -34,7 +36,9 @@ export default function SkillsSection() {
                 <p className="text-2xl font-semibold my-4 text-gray-200 ">
                     {skill.skillLevel}%
                 </p>
-                <p className="text-indigo-500 font-semibold">{skill.name}</p>
+                <p className="text-indigo-500 font-semibold">
+                    {skill.name}
+                </p>
             </div>
                 ))}
         </div>

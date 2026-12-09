@@ -2,6 +2,26 @@ import { LuGraduationCap } from 'react-icons/lu'
 import Header from '../general/Header'
 import ResumeCard from './ResumeCard'
 
+
+const ExperienceCard = [
+  {
+    role: "Backend Developer",
+    date: "2018 - 2020",
+    description: "Aryan System ERP "
+  },
+  {
+    role: "Backend Developer",
+    date: "2018 - 2020",
+    description: "Flightio (Dourparvaz)"
+  },
+  {
+    role: "Backend Developer",
+    date: "2018 - 2020",
+    description: "Aryan System ERP "
+  }
+]
+
+
 export default function ResumeSection() {
   return (
       <section id="#resume" className='my-12'>
