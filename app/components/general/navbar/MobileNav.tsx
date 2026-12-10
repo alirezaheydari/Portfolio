@@ -27,16 +27,17 @@ export default function MobileNav({ navOpen, onClose }: MobileNavProps) {
                           </Link>
                       </li>
                 );
-          })}
-        </ul>
-      
-      <LinkButton
+              })}
+        
+        <LinkButton
           href="/document/resume.pdf"
           text="Download CV"
           download
           iconPosition="left"
           icon={LuDownload}
           />
+        </ul>
+      
     </>
   )
 }
