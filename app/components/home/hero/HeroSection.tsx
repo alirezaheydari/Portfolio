@@ -43,7 +43,7 @@ export default function HeroSection() {
 
           <div className='relative z-10 flex w-full max-w-6xl flex-col items-center'>
               {/* growing image */}
-                <div className="relative h-37.5 w-37.5 shrink-0">
+                <div className="relative h-37.5 w-37.5 shrink-0" data-aos="fade-up">
                 {/* Glowing background */}
                 <div className="absolute inset-0 rounded-full
                     bg-linear-to-r from-blue-500 to-purple-600
@@ -64,19 +64,20 @@ export default function HeroSection() {
             </div>
             <div className='w-full text-center'>
                 
-            <h1 className='text-center text-3xl sm:text-4xl md:text-5xl lg:text-6xl my-6 font-bold tracking-wide text-transparent bg-clip-text bg-linear-to-r from-indigo-500 to-gray-300'>
+            <h1  data-aos="fade-up"  data-aos-delay="200" className='text-center text-3xl sm:text-4xl md:text-5xl lg:text-6xl my-6 font-bold tracking-wide text-transparent bg-clip-text bg-linear-to-r from-indigo-500 to-gray-300'>
                 Hi, I&apos;m a .Net Developer
             </h1>     
                   <AnimatedIntro />
                   <div className='flex  justify-center my-6'>
-                  <LinkButton
-                      href="#projects"
-                      text="See my work"
-                      iconPosition='right'
-                      rounded={true}
-                      icon={LuArrowRight}
-                  />
-                      
+                      <LinkButton 
+                        aosType='fade-up'    
+                        aosDelay={600}
+                        animation
+                        href="#projects"
+                        text="See my work"
+                        iconPosition='right'
+                        rounded={true}
+                        icon={LuArrowRight} />                      
                   </div>
             </div>
 

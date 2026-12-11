@@ -28,7 +28,8 @@ export default function ContactSection() {
 
   return (
         <section id='contact' className="py-16 lg:py-30">
-            <div className="w-[90%] md:w-[80%] lg:w-[70%] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-12">
+          <div className="w-[90%] md:w-[80%] lg:w-[70%] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-12">
+              <div data-aos="fade-right">
                     <div >
                             <h2 className="py-3 text-3xl md:text-4xl font-bold tracking-wide text-transparent bg-clip-text bg-linear-to-r from-indigo-500 to-gray-300">Ready to Collaboration?</h2>
                             <p className="text-gray-400 mb-10 text-base lg:text-lg leading-relaxed">
@@ -56,9 +57,10 @@ export default function ContactSection() {
                       })}
                   </div>
               </div>
+              </div>
               
               {/* form */}
-              <div>
+              <div data-aos="zoom-in">
                   <form className="rounded-lg bg-slate-900 px-4 py-8" action="">
                       <input 
                         type="text" placeholder="Your Name" 
