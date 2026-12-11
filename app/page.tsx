@@ -6,6 +6,7 @@ import ProjectSection from "./components/projects/ProjectSection";
 import ResumeSection from "./components/resume/ResumeSection";
 import SkillsSection from "./components/skills/SkillsSection";
 import TestimonialsSection from "./components/testimonials/TestimonialsSection";
+import { Toaster } from "react-hot-toast";
 
 export default function Home() {
   return (
@@ -17,6 +18,7 @@ export default function Home() {
       <TestimonialsSection />
       <SkillsSection />
       <ContactSection />
+      <Toaster />
     </AnimationLayout>
   );
 }
