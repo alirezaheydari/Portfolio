@@ -1,3 +1,4 @@
+import AnimationLayout from "@/layouts/AnimationLayout";
 import ContactSection from "./components/contact/ContactSection";
 import HeroSection from "./components/home/hero/HeroSection";
 import ServiceSection from "./components/home/services/ServiceSection";
@@ -8,7 +9,7 @@ import TestimonialsSection from "./components/testimonials/TestimonialsSection";
 
 export default function Home() {
   return (
-    <>
+    <AnimationLayout>
       <HeroSection />
       <ServiceSection />
       <ResumeSection />
@@ -16,6 +17,6 @@ export default function Home() {
       <TestimonialsSection />
       <SkillsSection />
       <ContactSection />
-    </>
+    </AnimationLayout>
   );
 }
