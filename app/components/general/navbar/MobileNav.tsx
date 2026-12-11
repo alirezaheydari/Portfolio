@@ -9,7 +9,7 @@ interface MobileNavProps {
 }
 
 
-export default function MobileNav({ navOpen, onClose }: MobileNavProps) {
+export default function MobileNav({ navOpen, onClose}: MobileNavProps) {
 
   const showMobileNav = navOpen ? 'translate-x-0' : 'translate-x-full';
 
@@ -22,7 +22,10 @@ export default function MobileNav({ navOpen, onClose }: MobileNavProps) {
               {navLinks.map((link: { url: string; label: string }) => {
                   return (
                       <li key={link.url}>
-                          <Link className="flex justify-center items-center text-xl font-medium text-white py-4 px-6 rounded-lg hover:bg-slate-700/50 hover:text-cyan-300 transition-all duration-300 border-b border-slate-700/30 " href={link.url}>
+                      <Link
+                        onClick={onClose}
+                        className="flex justify-center items-center text-xl font-medium text-white py-4 px-6 rounded-lg hover:bg-slate-700/50 hover:text-cyan-300 transition-all duration-300 border-b border-slate-700/30 "
+                        href={link.url}>
                               {link.label}
                           </Link>
                       </li>
